@@ -1,0 +1,80 @@
+# (Virtual Environment)
+myenv/
+venv/
+env/
+ENV/
+
+# (Python Artifacts)
+*.py[cod]
+__pycache__/
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# (IDE & Editor)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# (Jupyter Notebook)
+.ipynb_checkpoints
+*.ipynb
+
+# (Data Files - optional, comment out if you want to commit)
+# (Keep only essential CSV files)
+*.csv
+# features.csv
+
+# (Model Files - optional, only commit model definition, not weights)
+*.h5
+*.pkl
+*.pth
+
+# (TensorFlow/Keras)
+*.tflite
+tf_logs/
+*.pb
+saved_model/
+
+# (OS Files)
+.DS_Store
+Thumbs.db
+*.log
+
+# (Arduino)
+*.bak
+*.ino.cpp
+*.ino.d
+
+# (CSV Dataset)
+data.txt
+shots.txt
+
+# (Misc)
+.env
+.venv
+*.tmp
+*.temp
+.cache/
